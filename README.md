@@ -14,9 +14,9 @@ npm run build
 
 ## Before launch
 
-1. Fill in `src/config/site.ts`: the organisation's name, the contact email, and later the Google Play address.
-2. Set `SITE_URL` to the public address in the hosting settings. `.env.example` shows the format.
-3. Give Google Play the address of `/privacy`.
+1. Add the Google Play address to `src/config/site.ts` once the game is live.
+2. Point `sunstroke.live` at the host, and make sure `support@sunstroke.live` receives mail. Production builds use `https://sunstroke.live` unless `SITE_URL` is set.
+3. Give Google Play the privacy policy address: `https://sunstroke.live/privacy`.
 
 ## Host it
 
