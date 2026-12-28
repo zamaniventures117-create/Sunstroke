@@ -1,0 +1,6 @@
+.policy { max-width: 796px; margin-inline: auto; padding: clamp(34px, 5vw, 64px) 18px clamp(48px, 7vw, 90px); }
+.policy h2 { font-size: 32px; font-weight: 400; margin: 38px 0 8px; }
+.policy p + p, .policy ul { margin-top: 12px; }
+.policy ul { padding-left: 22px; }
+.policy li + li { margin-top: 6px; }
+.policy .short { background: var(--sun); border-radius: 18px; padding: 22px 24px; font-size: 19px; }

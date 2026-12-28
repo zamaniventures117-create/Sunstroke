@@ -1,0 +1,10 @@
+.hero { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; min-height: min(calc(100svh - 64px), 800px); padding: clamp(34px, 6vh, 74px) var(--gutter) 34px; background: #e88b5c; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 60%, rgb(42 15 24 / 0.82) 86%); }
+.picture { z-index: -2; object-fit: cover; object-position: 58% bottom; }
+.hero h1, .get { width: 100%; max-width: var(--page); margin-inline: auto; }
+.hero h1 { font-size: clamp(76px, 15vw, 190px); line-height: 0.86; color: var(--cream); text-shadow: 0 0.045em 0 var(--deep); text-indent: -0.03em; }
+.get { margin-top: auto; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: center; justify-content: space-between; }
+.get p { max-width: 31ch; font-size: clamp(19px, 2.1vw, 25px); line-height: 1.35; color: var(--cream); }
+
+@media (max-width: 540px) { .picture { object-position: 66% bottom; } }
+@media (max-width: 370px) { .hero h1 { font-size: 21vw; } }

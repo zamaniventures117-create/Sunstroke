@@ -1,0 +1,9 @@
+.section { background: var(--red); color: #fff; }
+.intro { padding-bottom: clamp(26px, 3vw, 44px); }
+.strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.strip figure { margin: 0; position: relative; }
+.strip img { width: 100%; height: clamp(300px, 40vw, 560px); object-fit: cover; }
+.strip figcaption { position: absolute; inset: auto 0 0; padding: 60px 20px 16px; background: linear-gradient(transparent, rgb(42 15 24 / 0.85)); line-height: 1.35; }
+.strip b { display: block; font: 400 28px/1.1 var(--display); }
+
+@media (max-width: 860px) { .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
