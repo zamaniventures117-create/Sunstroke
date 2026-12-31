@@ -6,10 +6,10 @@ import storm from '@/images/storm.jpg';
 import styles from './Skies.module.css';
 
 const skies = [
-  { image: day, alt: 'People lined up at the counter in daylight', name: 'Day', text: 'Clear ground and quick hares.' },
-  { image: dusk, alt: 'Cooks at the grill at dusk', name: 'Dusk', text: 'Long shadows, bigger orders.' },
-  { image: storm, alt: 'Hunting buffalo in blowing sand', name: 'Sandstorm', text: 'You walk slower and see less.' },
-  { image: night, alt: 'The camp at night, lit by the grill', name: 'Night', text: 'Hyenas. Do not drop dinner.' },
+  { image: day, alt: 'The player bringing roast meat to the counter in daylight', name: 'Day', text: 'Clear ground and quick hares.' },
+  { image: dusk, alt: 'The player and a cook at the grill at dusk', name: 'Dusk', text: 'Long shadows, bigger orders.' },
+  { image: storm, alt: 'Hunting camels and oryx in blowing sand', name: 'Sandstorm', text: 'You walk slower and see less.' },
+  { image: night, alt: 'The camp at night, lit by the grill', name: 'Night', text: 'Hyenas come. Do not drop dinner.' },
 ];
 
 export function Skies() {

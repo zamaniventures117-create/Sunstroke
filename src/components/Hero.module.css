@@ -6,5 +6,5 @@
 .get { margin-top: auto; padding-top: 40px; display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: center; justify-content: space-between; }
 .get p { max-width: 31ch; font-size: clamp(19px, 2.1vw, 25px); line-height: 1.35; color: var(--cream); }
 
-@media (max-width: 540px) { .picture { object-position: 66% bottom; } }
+@media (max-width: 540px) { .picture { object-position: 50% bottom; } }
 @media (max-width: 370px) { .hero h1 { font-size: 21vw; } }

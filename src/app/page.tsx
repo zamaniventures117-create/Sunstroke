@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Crew } from '@/components/Crew';
 import { Facts } from '@/components/Facts';
+import { Fight } from '@/components/Fight';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
@@ -16,6 +17,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <Steps />
+        <Fight />
         <Crew />
         <Skies />
         <Facts />

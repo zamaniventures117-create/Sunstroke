@@ -2,7 +2,7 @@
 export const site = {
   name: 'Sunstroke',
   title: 'Sunstroke, a desert cooking and hunting game',
-  description: 'Thrown out of a helicopter over the desert. Hunt, roast and sell to the hungry line at your gate. Thirty timed levels for Android phones and tablets.',
+  description: 'Thrown out of a helicopter over the desert. Hunt, fight off lions and bears, and roast for the hungry line at your gate. Thirty timed levels for Android phones and tablets.',
   /** The organisation, exactly as it is registered in Play Console. */
   organization: 'ZAMANI VENTURES',
   /** A public contact address, best on the organisation's own domain. */

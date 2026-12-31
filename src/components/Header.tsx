@@ -11,6 +11,7 @@ export function Header() {
         <Link className="brand" href="/" aria-label={`${site.name} home`}><Image src={icon} alt="" width={40} height={40} /><span className={styles.name}>{site.name}</span></Link>
         <nav className={styles.nav} aria-label="Main">
           <Link href="/#game">The game</Link>
+          <Link className={styles.extra} href="/#fight">Fights</Link>
           <Link href="/#crew">Your crew</Link>
           <Link className={styles.extra} href="/#levels">Levels</Link>
           <Link href="/privacy">Privacy</Link>
